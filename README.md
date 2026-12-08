@@ -8,8 +8,8 @@ The BIG-IP **tenant** that runs on top of F5OS is a separate host and should kee
 
 | Layer | Example | Template |
 |---|---|---|
-| F5OS platform (management IP of the appliance) | `x.x.x.113` | this template |
-| BIG-IP tenant (management IP of the tenant) | `x.x.x.118` | F5 Big-IP by SNMP |
+| F5OS platform (management IP of the appliance) | `192.0.2.10` | this template |
+| BIG-IP tenant (management IP of the tenant) | `192.0.2.20` | F5 Big-IP by SNMP |
 
 ## What it monitors
 
